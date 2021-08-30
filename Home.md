@@ -23,9 +23,9 @@ To output data, use either the `Say ()` or `Think ()` blocks. They all print dat
 
 ### Demo
 
-This programs (`tests/aplusb.sb3`) takes in two numbers and outputs their sum.
+This program (`tests/aplusb.sb3`) takes in two numbers and outputs their sum.
 
-![A plus B](/images/aplusb.png)
+![A plus B](https://github.com/VNOI-Admin/scratch-run/wiki/images/aplusb.png)
 
 ```shell
 $ scratch-run tests/aplusb.sb3
