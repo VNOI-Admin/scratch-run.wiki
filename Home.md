@@ -20,3 +20,15 @@ To read input token by token, set the question to `read_token`. In this case, th
 ### Output
 
 To output data, use either the `Say ()` or `Think ()` blocks. They all print data to the standard output. The only difference is that `Say ()` will print data with a newline character (`\n`), while `Think ()` does not.
+
+### Demo
+
+This programs (`tests/aplusb.sb3`) takes in two numbers and outputs their sum.
+
+![A plus B](/images/aplusb.png)
+
+```shell
+$ scratch-run tests/aplusb.sb3
+1 2
+3
+```
