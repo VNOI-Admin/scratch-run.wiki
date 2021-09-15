@@ -19,7 +19,7 @@ To read input token by token, set the question to `read_token`. In this case, th
 
 ### Output
 
-To output data, use either the `Say ()` or `Think ()` blocks. They all print data to the standard output. The only difference is that `Say ()` will print data with a newline character (`\n`), while `Think ()` does not.
+To output data, use either the `Say ()` or `Think ()` blocks. They all print data to the standard output. The only difference is that `Say ()` prints data with a newline character (`\n`), while `Think ()` does not.
 
 ### Demo
 
